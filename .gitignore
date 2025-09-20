@@ -20,3 +20,4 @@ __pycache__
 pytest.ini
 /test_output
 /output_*
+debug_content/
